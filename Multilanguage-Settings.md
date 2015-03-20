@@ -9,6 +9,8 @@ Currently the Supported Languages are:
 * English
 * German
 * French
+* Spanish
+* Italian
 
 ### How To
 
